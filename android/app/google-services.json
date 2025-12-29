@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067981204416",
+    "project_id": "cityconnect-aj0212",
+    "storage_bucket": "cityconnect-aj0212.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067981204416:android:fdf696e2f136f8d5377625",
+        "android_client_info": {
+          "package_name": "com.aj.cityconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6lKxLoe97vPgOdoAG6VmKJsSlg_xRjx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
